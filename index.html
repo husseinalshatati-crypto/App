@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/style.css">
+    <title>FreeTent</title>
+    <style>
+        body {
+            margin: 0;
+        }
+        .vo{
+            color: orange;
+            font-size: 39px;
+            text-align: centre;
+        }
+        .data{
+             font-size: 39px;
+        }
+        .fo{
+             color: red;
+            font-size: 20px;
+            text-align: centre;
+            
+        }
+        .hu img{vertical-align: middle;}
+        .hu .ss{
+            position: absolute;
+            bottom: 20;
+            background: rgba(0,0,0,0.5);
+            color:red;
+            width:360px;
+            padding: 20px;
+        }
+         .navbar {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            background-color: orange;
+            text-align: center;
+        }
+
+        .navbar li {
+            display: inline-block;
+        }
+
+        .navbar a {
+            display: block;
+            padding: 0 10px;
+            text-decoration: none;
+            text-transform: capitalize;
+            font-size: 18px;
+            color: white;
+            line-height: 40px;
+            transition-duration: .3s;
+
+        }
+        .navbar a:hover {
+            background-color: black;
+        }
+
+        section {
+            text-align: center;
+            margin-top: 90px;
+
+        }
+
+        section p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+        .title{
+            color: orange;
+            font-size: 39px;
+            text-align: centre;
+        }
+        .bu{
+            border 1px solid #700;
+            padding: 15px;
+            color: #fff;
+            background: #700;
+            border-raduis: 15px;
+            transition: all 0.5;
+            font-size: 20px;
+        }
+        .bu :hover{
+            border 1px solid #700;
+            padding: 15px;
+            color: #fff;
+            background: #700;
+            border-raduis: 15px;
+            transition: all 0.5;
+            font-size: 20px;
+        }
+    
+        
+     
+    </style>
+
+
+</head>
+
+<body>
+    
+    <div class="vo">
+        <h1>FreeTent</h1>
+    </div>
+    <div class='fo'>
+        <p>
+        تنبيه يُرجي كتابة البيانات بشكل صحيح لكي استطيع التواصل معك
+        </p>
+    </div>
+    <form action="" method="post">
+        <div class="data">
+     
+            <input type="text" name="name" required placeholder="name">
+        
+        
+        
+            <input type='email' name='email' required placeholder='email'>
+        
+         
+           
+            <input type="country" name="country" required placeholder="country">
+            
+            <br>
+        
+            <textarea name="message"
+             required placeholder="message"></textarea>
+           
+            
+           
+            
+            <input type='file'>
+          
+           <label for='phone' class='title'>phone</label>
+        
+           <input type='tel' name='phone' required placeholder ='phone' id='phone'>
+            
+            
+            <br>
+            
+            <input type='hidden' name='_captcha' value='false'>
+             <input type='hidden' name='_template' value='table'>
+            
+        
+            <button type='submit'>Submit</button>
+             <button type='reset'>Reset</button>
+        
+        
+            
+           
+        
+        </div>
+    </form>
+    <br>
+    <button class='bu'>Hussein</button>
+    <form>
+        <div>
+            <var name='no'>
+                <input type='number'name='code' required placeholder='code'>
+            </var>
+            
+            <button type='submit'>Submit</button>
+        </div>
+    </form>
+    <script>
+        if{no==1} {
+        document.write('hello')
+        }
+    </script>
+     <nav>
+        <ul class="navbar">
+           <h1 id='test'>Let ś go</h1>
+            <button onclick='test()'>START</button>
+            <h1>∆∆∆∆∆</h1>
+        </ul>
+    </nav>
+     <nav>
+        <ul class="navbar">
+           <h1 id='test'>Let ś go</h1>
+            <button onclick='test()'>START</button>
+            <h1>∆∆∆∆∆</h1>
+        </ul>
+    </nav>
+    <br>
+    <div class='hu'>
+        <img src='' width= '360px'  height='200px'>
+        <div class='ss'>
+            <h1>Hussein Al Shatati</h1>
+        </div>  
+    </div>
+    <script>
+        funcation test(){
+            document.getElementById('test').innerHTML='Ok'
+        }
+    </script>
+  
+    
+  
+    
+</body>
+
+</html>
